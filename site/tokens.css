@@ -43,8 +43,8 @@
   --color-success: oklch(43% 0.11 155);
   --color-transparent: transparent;
 
-  --font-display: "Instrument Serif", "Iowan Old Style", "Palatino Linotype", serif;
-  --font-body: "Schibsted Grotesk", "Avenir Next", "Segoe UI", sans-serif;
+  --font-display: "Fraunces", "Iowan Old Style", "Palatino Linotype", serif;
+  --font-body: "DM Sans", "Avenir Next", "Segoe UI", sans-serif;
   --font-mono: "Geist Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
 
   --space-3xs: .25rem;
